@@ -1,0 +1,47 @@
+# 1. Line (1, 2) to (9, 5)
+print("Line 1: (1, 2) to (9, 5)")
+x1, y1, x2, y2 = 1, 2, 9, 5
+dx, dy = x2 - x1, y2 - y1
+steps = max(abs(dx), abs(dy))
+x_inc, y_inc = dx / steps, dy / steps
+x, y = float(x1), float(y1)
+for _ in range(steps + 1):
+    print((round(x), round(y)))
+    x += x_inc
+    y += y_inc
+
+# 2. Line (2, 1) to (5, 9)
+print("\nLine 2: (2, 1) to (5, 9)")
+x1, y1, x2, y2 = 2, 1, 5, 9
+dx, dy = x2 - x1, y2 - y1
+steps = max(abs(dx), abs(dy))
+x_inc, y_inc = dx / steps, dy / steps
+x, y = float(x1), float(y1)
+for _ in range(steps + 1):
+    print((round(x), round(y)))
+    x += x_inc
+    y += y_inc
+
+# 3. Line (1, 6) to (9, 2)
+print("\nLine 3: (1, 6) to (9, 2)")
+x1, y1, x2, y2 = 1, 6, 9, 2
+dx, dy = x2 - x1, y2 - y1
+steps = max(abs(dx), abs(dy))
+x_inc, y_inc = dx / steps, dy / steps
+x, y = float(x1), float(y1)
+for _ in range(steps + 1):
+    print((round(x), round(y)))
+    x += x_inc
+    y += y_inc
+
+# 4. Line (2, 4) to (9, 4)
+print("\nLine 4: (2, 4) to (9, 4)")
+x1, y1, x2, y2 = 2, 4, 9, 4
+dx, dy = x2 - x1, y2 - y1
+steps = max(abs(dx), abs(dy))
+x_inc, y_inc = dx / steps, dy / steps
+x, y = float(x1), float(y1)
+for _ in range(steps + 1):
+    print((round(x), round(y)))
+    x += x_inc
+    y += y_inc
